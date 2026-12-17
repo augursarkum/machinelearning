@@ -6,4 +6,4 @@ plt.title("Example line plot")
 plt.xlabel("X-Axis")
 plt.ylabel("Y-Axis")
 plt.legend()
-plt.show
+plt.show()
